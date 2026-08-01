@@ -1,0 +1,3 @@
+Bash git init
+git add .
+git commit -m "Full nandbox clone
